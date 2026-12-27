@@ -36,9 +36,9 @@
   <h1>Someone left<br>a fire on.</h1>
   <div>
     <p class="what">VERDANT, an extraction RPG for iPhone. In the making.</p>
-    <!-- Not connected yet: the email provider's form address goes in action="". -->
+    <!-- Sign-ups go to the "smutchy.io" form in Kit. Without an action, the socials show instead. -->
     <p id="soon" hidden>Follow the smoke<br><a href="https://www.instagram.com/smutchyio/">Instagram</a> &nbsp; <a href="https://www.tiktok.com/@smutchyio">TikTok</a></p>
-    <form id="f" action="" method="post">
+    <form id="f" action="https://app.kit.com/forms/10389147/subscriptions" method="post">
       <label for="e">Call me home when it's ready.</label>
       <input id="e" type="email" name="email_address" placeholder="your email" autocomplete="email" required>
       <button>Call me home</button>
@@ -48,8 +48,7 @@
   </div>
 </main>
 <script>
-  // Until a provider is connected, say so instead of pretending to sign anyone up.
-  // No email tool yet: offer the socials instead of a box that goes nowhere.
+  // No email tool connected: offer the socials instead of a box that goes nowhere.
   if (!f.getAttribute('action')) { f.hidden = true; n.hidden = true; soon.hidden = false; }
   // Firelight that breathes and embers that rise, drawn in chunky pixels to match the art.
   const x = fx.getContext('2d'), still = matchMedia('(prefers-reduced-motion: reduce)').matches, embers = [];
